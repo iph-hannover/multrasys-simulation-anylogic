@@ -1,0 +1,45 @@
+
+================================================================================
+PERFORMANCE-ZUSAMMENFASSUNG: UAV-AGV Multi-Depot VRP
+================================================================================
+
+LAUFZEIT:
+  Gesamt:               92.69s
+  Initialpopulation:    0.76s
+  Ø Iteration:          0.09s
+  Ø Lokale Suche:       0.07s
+  Ø Lösung:             0.00s
+
+LÖSUNGEN:
+  Iterationen:          1000
+  Generiert:            20000
+  Valide:               6743 (33.7%)
+  Invalide:             2241
+  Übersprungen:         11016 (Operator ohne Änderung)
+
+QUALITÄT:
+  Beste Fitness:        0.0000
+  (bei Iteration 14)
+  Finale Top-K:         20
+
+KONVERGENZ:
+  Verbesserungen:       13 (1.3%)
+  Stagnationen:         987
+  Max. Stagnation:      986 Iterationen
+
+================================================================================
+OPERATOR-STATISTIKEN
+================================================================================
+✓ AKTIV | Intra-AGV Relocate        | Applied: 8036 | Improved:   83 | Success: 1.0%
+✓ AKTIV | Inter-AGV Relocate        | Applied: 8016 | Improved:   79 | Success: 1.0%
+✓ AKTIV | UAV Relocate              | Applied: 3948 | Improved:    0 | Success: 0.0%
+================================================================================
+
+================================================================================
+RESEEDING-STATISTIKEN
+================================================================================
+Reseed-Events:              197
+Generierte Lösungen:        1970
+Davon in Top-20 gelandet:    0
+Top-K Success Rate:         0.0%
+================================================================================
